@@ -1,0 +1,13 @@
+                     
+
+         Life Science Marketable Product (Diabetes Drug) 
+                  |
+               Product2  (Link Diabetes Drug to the base product)
+
+                  |
+      Product territory Detailed Availability (In Karnataka (from jan-dec only) => Territory2 (Bang region, South Zone)      
+                  |
+            Product Guidance (includes dosage guidance, comapliance rules like Promote only for diabetic patients)
+                  |
+    Life Science Product Account Restriction (Which doctor cannot be targeted and what prods it has like Drug A etc)  => Account (HCP / HCO)
+             

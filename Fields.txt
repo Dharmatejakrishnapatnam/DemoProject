@@ -1,0 +1,2 @@
+Parent Therapautic area -it is used to register a product in wider range medical terms like infections diseases-->viral infections 
+competetive product--it is a check box if it is a competation for other comapany then we will check it 
